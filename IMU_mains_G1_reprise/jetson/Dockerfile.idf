@@ -1,0 +1,4 @@
+# ESP-IDF officiel + dependances Python du composant micro-ROS
+# (procedure Docker du README de micro_ros_espidf_component, branche humble)
+FROM espressif/idf:release-v5.4
+RUN bash -c '. $IDF_PATH/export.sh > /dev/null && pip install catkin_pkg colcon-common-extensions lark "empy<4"'

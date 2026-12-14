@@ -1,0 +1,4 @@
+.pio/
+OldVersions/
+build/
+*.lck
